@@ -70,24 +70,26 @@ Nếu cấu hình thời gian không hợp lệ, LCD báo lỗi và hệ thống
 ## Cấu trúc thư mục
 
 ```text
-Core/
-  Inc/       Header files
-  Src/       main.c, scheduler, drivers và các FSM
-  Startup/   Mã khởi động STM32
-Drivers/     STM32 HAL và CMSIS
-docs/        Tài liệu và sơ đồ FSM
-traffic_light.ioc
+CO3009_traffic_light/
+├── .settings/
+├── Core/
+│   ├── Inc/       # Các tệp header (.h)
+│   ├── Src/       # main.c, scheduler, driver và ba FSM
+│   └── Startup/   # Mã khởi động STM32
+├── Drivers/       # Thư viện HAL và CMSIS
+├── docs/          # Bốn sơ đồ FSM
+├── .cproject
+├── .gitignore
+├── .mxproject
+├── .project
+├── STM32F103RBTX_FLASH.ld
+└── traffic_light.ioc
 ```
 
 ## Nhóm thực hiện
 
 - **Ma Đức Hoàng:** Cấu hình ngoại vi, scheduler, button, LCD, DHT20 và tích hợp tác vụ.
 - **Vũ Đại Dương:** Software timer, điều khiển đèn, các FSM và sơ đồ trạng thái.
-
-## Phiên bản nộp
-
-- Tag: `v1.0-final-2`
-- Commit: `2c87d93`
 
 ## Demo
 
